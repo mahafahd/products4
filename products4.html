@@ -1,0 +1,122 @@
+<?php
+// ============================
+// 📘 30 دالة (مصفوفات + نصوص) في PHP
+// ============================
+
+// ---------- 🧮 دوال المصفوفات ----------
+
+// 1. count()
+$arr = [1, 2, 3];
+echo "1. count(): " . count($arr) . "\n";
+
+// 2. array_push()
+array_push($arr, 4);
+echo "2. array_push(): " . implode(", ", $arr) . "\n";
+
+// 3. array_pop()
+array_pop($arr);
+echo "3. array_pop(): " . implode(", ", $arr) . "\n";
+
+// 4. array_shift()
+array_shift($arr);
+echo "4. array_shift(): " . implode(", ", $arr) . "\n";
+
+// 5. array_unshift()
+array_unshift($arr, 10);
+echo "5. array_unshift(): " . implode(", ", $arr) . "\n";
+
+// 6. array_merge()
+$arr2 = [5, 6];
+$merged = array_merge($arr, $arr2);
+echo "6. array_merge(): " . implode(", ", $merged) . "\n";
+
+// 7. array_slice()
+$slice = array_slice($merged, 1, 2);
+echo "7. array_slice(): " . implode(", ", $slice) . "\n";
+
+// 8. array_reverse()
+$rev = array_reverse($merged);
+echo "8. array_reverse(): " . implode(", ", $rev) . "\n";
+
+// 9. in_array()
+echo "9. in_array(5): " . (in_array(5, $merged) ? "Yes" : "No") . "\n";
+
+// 10. array_search()
+echo "10. array_search(6): " . array_search(6, $merged) . "\n";
+
+// 11. sort()
+sort($merged);
+echo "11. sort(): " . implode(", ", $merged) . "\n";
+
+// 12. array_sum()
+echo "12. array_sum(): " . array_sum($merged) . "\n";
+
+// 13. array_unique()
+$dup = [1, 1, 2, 2, 3];
+$unique = array_unique($dup);
+echo "13. array_unique(): " . implode(", ", $unique) . "\n";
+
+// 14. array_diff()
+$a1 = [1, 2, 3];
+$a2 = [2, 3, 4];
+$diff = array_diff($a1, $a2);
+echo "14. array_diff(): " . implode(", ", $diff) . "\n";
+
+// 15. array_keys()
+$assoc = ["name" => "Ali", "age" => 25];
+echo "15. array_keys(): " . implode(", ", array_keys($assoc)) . "\n";
+
+// ---------- 🔤 دوال النصوص ----------
+
+// 16. strlen()
+$str = "Hello World";
+echo "16. strlen(): " . strlen($str) . "\n";
+
+// 17. strrev()
+echo "17. strrev(): " . strrev($str) . "\n";
+
+// 18. strtoupper()
+echo "18. strtoupper(): " . strtoupper($str) . "\n";
+
+// 19. strtolower()
+echo "19. strtolower(): " . strtolower($str) . "\n";
+
+// 20. ucfirst()
+echo "20. ucfirst(): " . ucfirst("hello") . "\n";
+
+// 21. ucwords()
+echo "21. ucwords(): " . ucwords("hello world") . "\n";
+
+// 22. substr()
+echo "22. substr(): " . substr($str, 0, 5) . "\n";
+
+// 23. strpos()
+echo "23. strpos(): " . strpos($str, "World") . "\n";
+
+// 24. str_replace()
+echo "24. str_replace(): " . str_replace("World", "PHP", $str) . "\n";
+
+// 25. trim()
+$txt = "   PHP   ";
+echo "25. trim(): '" . trim($txt) . "'\n";
+
+// 26. explode()
+$parts = explode(" ", $str);
+echo "26. explode(): " . implode(", ", $parts) . "\n";
+
+// 27. implode()
+$newStr = implode("-", $parts);
+echo "27. implode(): " . $newStr . "\n";
+
+// 28. str_repeat()
+echo "28. str_repeat(): " . str_repeat("Hi ", 3) . "\n";
+
+// 29. str_shuffle()
+echo "29. str_shuffle(): " . str_shuffle($str) . "\n";
+
+// 30. number_format()
+$num = 12345.6789;
+echo "30. number_format(): " . number_format($num, 2) . "\n";
+
+?>
+
